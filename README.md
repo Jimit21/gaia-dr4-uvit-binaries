@@ -1,5 +1,7 @@
 # Far-UV Search for White Dwarf Companions in Gaia DR4 Binaries Using AstroSat/UVIT DR1
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25131897.svg)](https://doi.org/10.5281/zenodo.25131897)
+
 This repository contains the reproducible Python pipeline and vetted tables for a Far-Ultraviolet (FUV) search for hidden hot white dwarf (WD) companions in binary orbits from **ESA Gaia DR4** (`gaiadr4.nss_two_body_orbit`), using **ISRO's AstroSat/UVIT DR1** catalog (`J/ApJS/275/34/uvit_dr1`; Piridi et al. 2024, ApJS, 275, 34).
 
 ## Overview of Results
