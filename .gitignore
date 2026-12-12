@@ -1,0 +1,30 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Raw/cached catalogs
+data_cache/
+*.fits
+*.fit
+*.vot
+*.parquet
+*.csv.gz
+*.zip
+
+# Secrets
+.env
+.env.*
+.netrc
+_netrc
+*.token
+*.key
+
+# Python / OS / IDE artifacts
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

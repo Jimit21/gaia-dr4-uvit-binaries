@@ -1,0 +1,13 @@
+{
+  "endpoint": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "table": "gaiadr4.ap_xp",
+  "selected_cols": [
+    "teff_gspphot",
+    "ag_gspphot",
+    "ebpminrp_gspphot",
+    "ebminv_gspphot",
+    "logg_gspphot",
+    "mh_gspphot",
+    "spectraltype_espels"
+  ]
+}

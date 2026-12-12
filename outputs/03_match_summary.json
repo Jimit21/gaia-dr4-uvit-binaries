@@ -1,0 +1,9 @@
+{
+  "timestamp_utc": "2026-12-12T10:46:18.988183+00:00",
+  "total_matches_2arcsec": 693,
+  "total_matches_1p5arcsec": 685,
+  "fuv_excess_candidates_total": 49,
+  "fuv_excess_candidates_1p5arcsec": 48,
+  "median_sep_arcsec_all": 0.281,
+  "median_fuv_excess_candidates_mag": 5.5
+}

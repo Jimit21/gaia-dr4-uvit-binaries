@@ -1,0 +1,13 @@
+{
+  "timestamp_utc": "2026-12-12T11:27:55.048605+00:00",
+  "candidates_vetted": 49,
+  "tier_counts": {
+    "REJECTED_REDDENED_HOT_PRIMARY": 37,
+    "TIER_1_GOLD_CANDIDATE": 5,
+    "TIER_2_SILVER_CANDIDATE": 4,
+    "KNOWN_BENCHMARK_RECOVERY": 2,
+    "REJECTED_CROWDING_BLEND": 1
+  },
+  "gold_galex_confirmed": 4,
+  "gold_uvit_unique": 1
+}

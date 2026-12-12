@@ -1,0 +1,23 @@
+{
+  "timestamp_utc": "2026-12-12T10:45:47.178472+00:00",
+  "uvit_fields_queried": 250,
+  "unique_gaia_dr4_nss_orbits_in_uvit_footprints": 5112,
+  "solution_type_counts": {
+    "Orbital": 3145,
+    "EclipsingBinary": 822,
+    "OrbitalPoorlyConstrained": 491,
+    "AstroSpectroSB1": 270,
+    "SB1": 228,
+    "OrbitalAlternative": 132,
+    "SB2": 7,
+    "EclipsingSpectroSB1": 7,
+    "Pulsation": 5,
+    "SB1ScanAngleK1": 3,
+    "EclipsingSpectroSB2": 1,
+    "AstroSpectroSB2": 1
+  },
+  "mirrors_used": [
+    "https://gea.esac.esa.int/tap-server/tap/sync"
+  ],
+  "cache_file": "data_cache\\gaia_dr4_nss_in_uvit.csv.gz"
+}

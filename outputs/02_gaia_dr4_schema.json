@@ -1,0 +1,51 @@
+{
+  "timestamp_utc": "2026-12-12T10:36:00.109771+00:00",
+  "nss_endpoint": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "gs_endpoint": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "selected_nss_cols": [
+    "source_id",
+    "solution_type",
+    "subtype",
+    "gof",
+    "significance",
+    "flags",
+    "ra",
+    "dec",
+    "parallax",
+    "parallax_error",
+    "pmra",
+    "pmdec",
+    "period",
+    "period_error",
+    "eccentricity",
+    "eccentricity_error",
+    "inclination",
+    "semi_major_axis",
+    "semi_major_axis_error",
+    "a_thiele_innes",
+    "b_thiele_innes",
+    "f_thiele_innes",
+    "g_thiele_innes",
+    "semi_amplitude_primary",
+    "semi_amplitude_primary_error",
+    "center_of_mass_velocity"
+  ],
+  "selected_gs_cols": [
+    "ref_epoch",
+    "phot_g_mean_mag",
+    "phot_bp_mean_mag",
+    "phot_rp_mean_mag",
+    "bp_rp",
+    "ruwe",
+    "distance_gspphot"
+  ],
+  "missing_optional_nss": [],
+  "missing_optional_gs": [
+    "teff_gspphot",
+    "logg_gspphot",
+    "mh_gspphot",
+    "ag_gspphot",
+    "ebpminrp_gspphot",
+    "non_single_star"
+  ]
+}

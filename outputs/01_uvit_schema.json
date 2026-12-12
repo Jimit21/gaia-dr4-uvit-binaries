@@ -1,0 +1,340 @@
+{
+  "timestamp_utc": "2026-12-12T10:33:24.777672+00:00",
+  "mode": "ASU-TSV",
+  "endpoint": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
+  "table": "J/ApJS/275/34/uvit_dr1",
+  "detected_mapping": {
+    "schema_format": "long_filter",
+    "ra": "RAJ2000",
+    "dec": "DEJ2000",
+    "id": "UID",
+    "field": "PIDTID",
+    "filter": "Filter",
+    "epoch": "Nepoch",
+    "fuv_mag_cols": [],
+    "fuv_err_map": {},
+    "nuv_mag_cols": [],
+    "nuv_err_map": {},
+    "long_mag_cols": [
+      "corPSFmag",
+      "AUTOmag",
+      "IRAFmag",
+      "ISOmag",
+      "APERmag12"
+    ],
+    "long_err_cols": [
+      "e_IRAFmag",
+      "e_AUTOmag",
+      "e_ISOmag",
+      "e_APERmag12"
+    ]
+  },
+  "all_columns": [
+    {
+      "column_name": "recno",
+      "datatype": "I8",
+      "unit": "",
+      "description": "Record number assigned by the VizieR team. Should Not be used for identification."
+    },
+    {
+      "column_name": "PID",
+      "datatype": "A7",
+      "unit": "",
+      "description": "Proposal ID of image"
+    },
+    {
+      "column_name": "TID",
+      "datatype": "A3",
+      "unit": "",
+      "description": "Target ID of image"
+    },
+    {
+      "column_name": "PIDTID",
+      "datatype": "A10",
+      "unit": "",
+      "description": "Field identification number in format PID_TID"
+    },
+    {
+      "column_name": "Filter",
+      "datatype": "a8",
+      "unit": "",
+      "description": "Filter used"
+    },
+    {
+      "column_name": "UID",
+      "datatype": "A16",
+      "unit": "",
+      "description": "Source identification number in format PID_TID_NUMBER"
+    },
+    {
+      "column_name": "RAJ2000",
+      "datatype": "F9.5",
+      "unit": "",
+      "description": "Right ascension of source (J2000)"
+    },
+    {
+      "column_name": "DEJ2000",
+      "datatype": "F9.5",
+      "unit": "",
+      "description": "Declination of source (J2000)"
+    },
+    {
+      "column_name": "Ximage",
+      "datatype": "F10.5",
+      "unit": "",
+      "description": "Physical x-coordinate of source"
+    },
+    {
+      "column_name": "Yimage",
+      "datatype": "F10.5",
+      "unit": "",
+      "description": "Physical y-coordinate of source"
+    },
+    {
+      "column_name": "Number",
+      "datatype": "I5",
+      "unit": "",
+      "description": "Source number assigned by source-extractor"
+    },
+    {
+      "column_name": "ISOmag",
+      "datatype": "F6.3",
+      "unit": "",
+      "description": "Isophotal apparent magnitude"
+    },
+    {
+      "column_name": "e_ISOmag",
+      "datatype": "F6.3",
+      "unit": "",
+      "description": "Uncertainty in ISOmag"
+    },
+    {
+      "column_name": "AUTOmag",
+      "datatype": "F6.3",
+      "unit": "",
+      "description": "Kron apparent magnitude of source"
+    },
+    {
+      "column_name": "e_AUTOmag",
+      "datatype": "F6.3",
+      "unit": "",
+      "description": "Uncertainty in AUTOmag"
+    },
+    {
+      "column_name": "SNR",
+      "datatype": "F8.3",
+      "unit": "",
+      "description": "Signal-to-noise ratio of source"
+    },
+    {
+      "column_name": "KRadius",
+      "datatype": "F6.3",
+      "unit": "",
+      "description": "Kron aperture radius"
+    },
+    {
+      "column_name": "Background",
+      "datatype": "F7.4",
+      "unit": "",
+      "description": "Local background of source"
+    },
+    {
+      "column_name": "Aimage",
+      "datatype": "F8.4",
+      "unit": "",
+      "description": "Semi-major axis of elliptical aperture in pixels"
+    },
+    {
+      "column_name": "Bimage",
+      "datatype": "F8.4",
+      "unit": "",
+      "description": "Semi-minor axis of elliptical aperture in pixels"
+    },
+    {
+      "column_name": "PAimage",
+      "datatype": "F8.4",
+      "unit": "",
+      "description": "Position angle of source"
+    },
+    {
+      "column_name": "Radius",
+      "datatype": "F7.3",
+      "unit": "",
+      "description": "Radius enclosing half of total flux of object"
+    },
+    {
+      "column_name": "Aworld",
+      "datatype": "E8.1",
+      "unit": "",
+      "description": "Semi-major axis of elliptical aperture in degrees"
+    },
+    {
+      "column_name": "Bworld",
+      "datatype": "E8.1",
+      "unit": "",
+      "description": "Semi-minor axis of elliptical aperture in degrees"
+    },
+    {
+      "column_name": "PAworld",
+      "datatype": "F8.4",
+      "unit": "",
+      "description": "Position angle"
+    },
+    {
+      "column_name": "FWHM",
+      "datatype": "F13.3",
+      "unit": "",
+      "description": "FWHM of source"
+    },
+    {
+      "column_name": "Elong",
+      "datatype": "F6.3",
+      "unit": "",
+      "description": "Elongation, Aimage / Bimage"
+    },
+    {
+      "column_name": "Ell",
+      "datatype": "F6.3",
+      "unit": "",
+      "description": "Ellipticity, 1 - Bimage / Aimage"
+    },
+    {
+      "column_name": "Class",
+      "datatype": "F6.3",
+      "unit": "",
+      "description": "[0/1] Star or galaxy classifier"
+    },
+    {
+      "column_name": "mu",
+      "datatype": "F6.3",
+      "unit": "",
+      "description": "Peak surface brightness above background"
+    },
+    {
+      "column_name": "APERmag3",
+      "datatype": "F6.3",
+      "unit": "",
+      "description": "? Apparent magnitude within aperture radius of 3 pixels"
+    },
+    {
+      "column_name": "APERmag12",
+      "datatype": "F6.3",
+      "unit": "",
+      "description": "? Apparent magnitude within aperture radius of 12 pixels"
+    },
+    {
+      "column_name": "APERmag15",
+      "datatype": "F6.3",
+      "unit": "",
+      "description": "? Apparent magnitude within aperture radius of 15 pixels"
+    },
+    {
+      "column_name": "e_APERmag3",
+      "datatype": "F6.3",
+      "unit": "",
+      "description": "? Uncertainty in APERmag3"
+    },
+    {
+      "column_name": "e_APERmag12",
+      "datatype": "F6.3",
+      "unit": "",
+      "description": "? Uncertainty in APERmag12"
+    },
+    {
+      "column_name": "e_APERmag15",
+      "datatype": "F9.3",
+      "unit": "",
+      "description": "? Uncertainty in APERmag15"
+    },
+    {
+      "column_name": "IRAFmag",
+      "datatype": "F6.3",
+      "unit": "",
+      "description": "? Apparent magnitude obtained after fitting Gaussian function"
+    },
+    {
+      "column_name": "corPSFmag",
+      "datatype": "F5.2",
+      "unit": "",
+      "description": "? PSF apparent magnitude after applying aperture and saturation correction"
+    },
+    {
+      "column_name": "e_IRAFmag",
+      "datatype": "F5.2",
+      "unit": "",
+      "description": "? Error in PSF magnitude"
+    },
+    {
+      "column_name": "Chi",
+      "datatype": "F5.2",
+      "unit": "",
+      "description": "? Goodness of PSF-fitting"
+    },
+    {
+      "column_name": "Sharpness",
+      "datatype": "F6.2",
+      "unit": "",
+      "description": "? Sharpness of PSF-fitting"
+    },
+    {
+      "column_name": "ExpMap",
+      "datatype": "F5.2",
+      "unit": "",
+      "description": "Exposure value of source"
+    },
+    {
+      "column_name": "ExpTime",
+      "datatype": "F8.2",
+      "unit": "",
+      "description": "Exposure time of image"
+    },
+    {
+      "column_name": "PSFFWHM",
+      "datatype": "F6.3",
+      "unit": "",
+      "description": "? PSF FWHM of image"
+    },
+    {
+      "column_name": "RAdegC",
+      "datatype": "F9.5",
+      "unit": "",
+      "description": "Right ascension at center of FoV (J2000)"
+    },
+    {
+      "column_name": "DEdegC",
+      "datatype": "F9.5",
+      "unit": "",
+      "description": "Declination at center of FoV (J2000)"
+    },
+    {
+      "column_name": "cdist",
+      "datatype": "F7.4",
+      "unit": "",
+      "description": "Distance of source from center of FoV"
+    },
+    {
+      "column_name": "Flagid",
+      "datatype": "I1",
+      "unit": "",
+      "description": "[0/7] Flag to identify field type (1)"
+    },
+    {
+      "column_name": "Nepoch",
+      "datatype": "A6",
+      "unit": "",
+      "description": "Flag to identify single and multi-epoch sources (2)"
+    },
+    {
+      "column_name": "NS/G",
+      "datatype": "I2",
+      "unit": "",
+      "description": "[0/1]? Probable star or galaxy (3)"
+    },
+    {
+      "column_name": "Stype",
+      "datatype": "a7",
+      "unit": "",
+      "description": "Source type (4)"
+    }
+  ]
+}

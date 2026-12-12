@@ -1,0 +1,1772 @@
+{
+  "timestamp_utc": "2026-12-12T10:35:29.527875+00:00",
+  "uvit_table": "J/ApJS/275/34/uvit_dr1",
+  "total_fuv_sources": 70244,
+  "total_fields_clustered": 250,
+  "fuv_bands_used": [
+    "F148W",
+    "F154W",
+    "F169M",
+    "F172M"
+  ],
+  "nuv_bands_used": [
+    "N219M",
+    "N242W",
+    "N245M",
+    "N263M",
+    "N279N"
+  ],
+  "fuv_mag_median": 21.36,
+  "fields": [
+    {
+      "field_id": "G05_251T02",
+      "ra_deg": 17.48972,
+      "dec_deg": -71.37353,
+      "radius_deg": 0.2818,
+      "n_fuv_sources": 5984
+    },
+    {
+      "field_id": "A03_127T02",
+      "ra_deg": 87.05175,
+      "dec_deg": -71.16674,
+      "radius_deg": 0.2877,
+      "n_fuv_sources": 4116
+    },
+    {
+      "field_id": "A02_028T03",
+      "ra_deg": 11.07826,
+      "dec_deg": 41.56866,
+      "radius_deg": 0.2955,
+      "n_fuv_sources": 3144
+    },
+    {
+      "field_id": "G07_011T01",
+      "ra_deg": 3.78684,
+      "dec_deg": -39.22252,
+      "radius_deg": 0.3307,
+      "n_fuv_sources": 2307
+    },
+    {
+      "field_id": "C02_045T03",
+      "ra_deg": 17.22168,
+      "dec_deg": -71.56882,
+      "radius_deg": 0.353,
+      "n_fuv_sources": 2287
+    },
+    {
+      "field_id": "G08_060T01",
+      "ra_deg": 114.2203,
+      "dec_deg": 65.5907,
+      "radius_deg": 0.2801,
+      "n_fuv_sources": 1639
+    },
+    {
+      "field_id": "A02_028T01",
+      "ra_deg": 10.77576,
+      "dec_deg": 41.2735,
+      "radius_deg": 0.2942,
+      "n_fuv_sources": 1590
+    },
+    {
+      "field_id": "A04_021T04",
+      "ra_deg": 10.61217,
+      "dec_deg": 41.59729,
+      "radius_deg": 0.3473,
+      "n_fuv_sources": 1589
+    },
+    {
+      "field_id": "A04_021T02",
+      "ra_deg": 10.31229,
+      "dec_deg": 40.97965,
+      "radius_deg": 0.2988,
+      "n_fuv_sources": 1530
+    },
+    {
+      "field_id": "G07_030T01",
+      "ra_deg": 314.23956,
+      "dec_deg": 31.05171,
+      "radius_deg": 0.3644,
+      "n_fuv_sources": 1383
+    },
+    {
+      "field_id": "A04_021T06",
+      "ra_deg": 11.06394,
+      "dec_deg": 41.29126,
+      "radius_deg": 0.4166,
+      "n_fuv_sources": 1362
+    },
+    {
+      "field_id": "A04_021T03",
+      "ra_deg": 10.31371,
+      "dec_deg": 41.2848,
+      "radius_deg": 0.3723,
+      "n_fuv_sources": 1322
+    },
+    {
+      "field_id": "G07_032T01",
+      "ra_deg": 337.42357,
+      "dec_deg": -20.82754,
+      "radius_deg": 0.4034,
+      "n_fuv_sources": 1274
+    },
+    {
+      "field_id": "A04_112T01",
+      "ra_deg": 84.55438,
+      "dec_deg": -64.14939,
+      "radius_deg": 0.272,
+      "n_fuv_sources": 1250
+    },
+    {
+      "field_id": "A04_022T04",
+      "ra_deg": 10.92307,
+      "dec_deg": 41.89061,
+      "radius_deg": 0.3415,
+      "n_fuv_sources": 1240
+    },
+    {
+      "field_id": "G08_006T01",
+      "ra_deg": 6.08203,
+      "dec_deg": -74.4252,
+      "radius_deg": 0.2941,
+      "n_fuv_sources": 1163
+    },
+    {
+      "field_id": "G07_011T03",
+      "ra_deg": 296.24013,
+      "dec_deg": -14.80879,
+      "radius_deg": 0.313,
+      "n_fuv_sources": 1149
+    },
+    {
+      "field_id": "G06_060T01",
+      "ra_deg": 314.29299,
+      "dec_deg": 31.23065,
+      "radius_deg": 0.3328,
+      "n_fuv_sources": 1098
+    },
+    {
+      "field_id": "A04_066T01",
+      "ra_deg": 31.87015,
+      "dec_deg": -74.49738,
+      "radius_deg": 0.2845,
+      "n_fuv_sources": 1074
+    },
+    {
+      "field_id": "G06_129T01",
+      "ra_deg": 311.57871,
+      "dec_deg": 30.35879,
+      "radius_deg": 0.2903,
+      "n_fuv_sources": 969
+    },
+    {
+      "field_id": "A03_106T01",
+      "ra_deg": 84.79791,
+      "dec_deg": -63.86316,
+      "radius_deg": 0.3018,
+      "n_fuv_sources": 845
+    },
+    {
+      "field_id": "G08_006T02",
+      "ra_deg": 26.24617,
+      "dec_deg": -74.63708,
+      "radius_deg": 0.306,
+      "n_fuv_sources": 759
+    },
+    {
+      "field_id": "A04_022T05",
+      "ra_deg": 11.26723,
+      "dec_deg": 42.19734,
+      "radius_deg": 0.3648,
+      "n_fuv_sources": 726
+    },
+    {
+      "field_id": "A04_022T07",
+      "ra_deg": 11.42847,
+      "dec_deg": 41.66928,
+      "radius_deg": 0.3877,
+      "n_fuv_sources": 716
+    },
+    {
+      "field_id": "G05_215T01",
+      "ra_deg": 311.43319,
+      "dec_deg": 31.04096,
+      "radius_deg": 0.3466,
+      "n_fuv_sources": 690
+    },
+    {
+      "field_id": "G08_010T01",
+      "ra_deg": 11.87176,
+      "dec_deg": -25.30155,
+      "radius_deg": 0.3111,
+      "n_fuv_sources": 656
+    },
+    {
+      "field_id": "A04_021T05",
+      "ra_deg": 10.7138,
+      "dec_deg": 40.91683,
+      "radius_deg": 0.375,
+      "n_fuv_sources": 654
+    },
+    {
+      "field_id": "G06_151T01",
+      "ra_deg": 24.17733,
+      "dec_deg": 15.78304,
+      "radius_deg": 0.2974,
+      "n_fuv_sources": 623
+    },
+    {
+      "field_id": "C03_014T01",
+      "ra_deg": 17.20432,
+      "dec_deg": -71.22908,
+      "radius_deg": 0.3454,
+      "n_fuv_sources": 602
+    },
+    {
+      "field_id": "C02_045T01",
+      "ra_deg": 17.79204,
+      "dec_deg": -71.44225,
+      "radius_deg": 0.3795,
+      "n_fuv_sources": 586
+    },
+    {
+      "field_id": "G05_187T01",
+      "ra_deg": 337.41714,
+      "dec_deg": -20.83035,
+      "radius_deg": 0.2728,
+      "n_fuv_sources": 569
+    },
+    {
+      "field_id": "G08_006T03",
+      "ra_deg": 31.59371,
+      "dec_deg": -74.68491,
+      "radius_deg": 0.272,
+      "n_fuv_sources": 568
+    },
+    {
+      "field_id": "G07_009T01",
+      "ra_deg": 311.46078,
+      "dec_deg": 30.93909,
+      "radius_deg": 0.3661,
+      "n_fuv_sources": 559
+    },
+    {
+      "field_id": "T01_145T01",
+      "ra_deg": 29.03604,
+      "dec_deg": -73.62037,
+      "radius_deg": 0.2779,
+      "n_fuv_sources": 556
+    },
+    {
+      "field_id": "G06_151T02",
+      "ra_deg": 183.91141,
+      "dec_deg": 36.3131,
+      "radius_deg": 0.3224,
+      "n_fuv_sources": 551
+    },
+    {
+      "field_id": "G07_005T02",
+      "ra_deg": 157.09891,
+      "dec_deg": 68.41562,
+      "radius_deg": 0.2742,
+      "n_fuv_sources": 543
+    },
+    {
+      "field_id": "G07_005T01",
+      "ra_deg": 0.49769,
+      "dec_deg": -15.46464,
+      "radius_deg": 0.304,
+      "n_fuv_sources": 493
+    },
+    {
+      "field_id": "G05_204T01",
+      "ra_deg": 124.83349,
+      "dec_deg": 70.72444,
+      "radius_deg": 0.3069,
+      "n_fuv_sources": 474
+    },
+    {
+      "field_id": "G06_087T01",
+      "ra_deg": 64.99278,
+      "dec_deg": -54.93449,
+      "radius_deg": 0.2903,
+      "n_fuv_sources": 432
+    },
+    {
+      "field_id": "A03_044T04",
+      "ra_deg": 9.96947,
+      "dec_deg": 40.42525,
+      "radius_deg": 0.3687,
+      "n_fuv_sources": 396
+    },
+    {
+      "field_id": "A03_065T01",
+      "ra_deg": 205.55261,
+      "dec_deg": 28.37971,
+      "radius_deg": 0.2933,
+      "n_fuv_sources": 394
+    },
+    {
+      "field_id": "G07_060T01",
+      "ra_deg": 184.57539,
+      "dec_deg": 29.93354,
+      "radius_deg": 0.2856,
+      "n_fuv_sources": 393
+    },
+    {
+      "field_id": "A03_044T03",
+      "ra_deg": 9.35041,
+      "dec_deg": 39.9501,
+      "radius_deg": 0.3082,
+      "n_fuv_sources": 390
+    },
+    {
+      "field_id": "A03_079T02",
+      "ra_deg": 26.58904,
+      "dec_deg": 61.19356,
+      "radius_deg": 0.2833,
+      "n_fuv_sources": 390
+    },
+    {
+      "field_id": "G05_240T01",
+      "ra_deg": 53.05825,
+      "dec_deg": -27.95254,
+      "radius_deg": 0.2864,
+      "n_fuv_sources": 385
+    },
+    {
+      "field_id": "A03_103T01",
+      "ra_deg": 137.99795,
+      "dec_deg": -64.8516,
+      "radius_deg": 0.3031,
+      "n_fuv_sources": 380
+    },
+    {
+      "field_id": "G06_087T04",
+      "ra_deg": 198.3703,
+      "dec_deg": 36.59302,
+      "radius_deg": 0.2628,
+      "n_fuv_sources": 371
+    },
+    {
+      "field_id": "G06_126T01",
+      "ra_deg": 314.22002,
+      "dec_deg": 31.05513,
+      "radius_deg": 0.3356,
+      "n_fuv_sources": 346
+    },
+    {
+      "field_id": "A02_124T01",
+      "ra_deg": 53.8357,
+      "dec_deg": -54.05743,
+      "radius_deg": 0.2798,
+      "n_fuv_sources": 339
+    },
+    {
+      "field_id": "G05_009T02",
+      "ra_deg": 13.19607,
+      "dec_deg": -26.61205,
+      "radius_deg": 0.2785,
+      "n_fuv_sources": 323
+    },
+    {
+      "field_id": "G05_240T02",
+      "ra_deg": 53.2828,
+      "dec_deg": -27.67014,
+      "radius_deg": 0.2875,
+      "n_fuv_sources": 321
+    },
+    {
+      "field_id": "G08_010T03",
+      "ra_deg": 140.52238,
+      "dec_deg": 50.96451,
+      "radius_deg": 0.2818,
+      "n_fuv_sources": 304
+    },
+    {
+      "field_id": "G07_057T02",
+      "ra_deg": 53.39986,
+      "dec_deg": -36.14221,
+      "radius_deg": 0.2827,
+      "n_fuv_sources": 294
+    },
+    {
+      "field_id": "G06_077T01",
+      "ra_deg": 195.03181,
+      "dec_deg": 28.03544,
+      "radius_deg": 0.2819,
+      "n_fuv_sources": 282
+    },
+    {
+      "field_id": "G07_033T01",
+      "ra_deg": 168.72703,
+      "dec_deg": 55.02319,
+      "radius_deg": 0.3824,
+      "n_fuv_sources": 260
+    },
+    {
+      "field_id": "G08_065T01",
+      "ra_deg": 141.48198,
+      "dec_deg": 52.25935,
+      "radius_deg": 0.2853,
+      "n_fuv_sources": 235
+    },
+    {
+      "field_id": "G07_031T01",
+      "ra_deg": 337.42116,
+      "dec_deg": -20.82256,
+      "radius_deg": 0.2836,
+      "n_fuv_sources": 232
+    },
+    {
+      "field_id": "G07_066T01",
+      "ra_deg": 55.49762,
+      "dec_deg": -47.22865,
+      "radius_deg": 0.2961,
+      "n_fuv_sources": 230
+    },
+    {
+      "field_id": "A02_197T02",
+      "ra_deg": 10.14423,
+      "dec_deg": 41.07609,
+      "radius_deg": 0.3619,
+      "n_fuv_sources": 228
+    },
+    {
+      "field_id": "A02_174T04",
+      "ra_deg": 184.65038,
+      "dec_deg": 29.75928,
+      "radius_deg": 0.2858,
+      "n_fuv_sources": 213
+    },
+    {
+      "field_id": "A02_006T01",
+      "ra_deg": 53.38499,
+      "dec_deg": -36.1441,
+      "radius_deg": 0.3015,
+      "n_fuv_sources": 205
+    },
+    {
+      "field_id": "G05_045T01",
+      "ra_deg": 168.9382,
+      "dec_deg": 43.00034,
+      "radius_deg": 0.2694,
+      "n_fuv_sources": 201
+    },
+    {
+      "field_id": "G05_009T01",
+      "ra_deg": 211.35959,
+      "dec_deg": 28.53823,
+      "radius_deg": 0.2927,
+      "n_fuv_sources": 197
+    },
+    {
+      "field_id": "G06_016T01",
+      "ra_deg": 189.24919,
+      "dec_deg": 14.25792,
+      "radius_deg": 0.3047,
+      "n_fuv_sources": 196
+    },
+    {
+      "field_id": "G06_135T01",
+      "ra_deg": 60.96724,
+      "dec_deg": -43.35369,
+      "radius_deg": 0.3043,
+      "n_fuv_sources": 195
+    },
+    {
+      "field_id": "G07_034T01",
+      "ra_deg": 115.46983,
+      "dec_deg": -18.18459,
+      "radius_deg": 0.2801,
+      "n_fuv_sources": 193
+    },
+    {
+      "field_id": "A02_197T05",
+      "ra_deg": 10.26133,
+      "dec_deg": 41.05359,
+      "radius_deg": 0.2843,
+      "n_fuv_sources": 192
+    },
+    {
+      "field_id": "A02_024T01",
+      "ra_deg": 186.51506,
+      "dec_deg": 12.60726,
+      "radius_deg": 0.2705,
+      "n_fuv_sources": 187
+    },
+    {
+      "field_id": "G05_234T02",
+      "ra_deg": 173.1576,
+      "dec_deg": 53.00768,
+      "radius_deg": 0.302,
+      "n_fuv_sources": 187
+    },
+    {
+      "field_id": "G05_230T02",
+      "ra_deg": 25.42766,
+      "dec_deg": -67.94274,
+      "radius_deg": 0.2745,
+      "n_fuv_sources": 185
+    },
+    {
+      "field_id": "A04_113T03",
+      "ra_deg": 349.74224,
+      "dec_deg": -42.24886,
+      "radius_deg": 0.3282,
+      "n_fuv_sources": 175
+    },
+    {
+      "field_id": "G06_019T01",
+      "ra_deg": 10.41051,
+      "dec_deg": -9.30715,
+      "radius_deg": 0.2805,
+      "n_fuv_sources": 175
+    },
+    {
+      "field_id": "A02_152T01",
+      "ra_deg": 80.99078,
+      "dec_deg": -24.45876,
+      "radius_deg": 0.3386,
+      "n_fuv_sources": 174
+    },
+    {
+      "field_id": "G07_069T01",
+      "ra_deg": 244.89772,
+      "dec_deg": 52.85335,
+      "radius_deg": 0.2798,
+      "n_fuv_sources": 174
+    },
+    {
+      "field_id": "G06_135T02",
+      "ra_deg": 123.68376,
+      "dec_deg": 49.06731,
+      "radius_deg": 0.2634,
+      "n_fuv_sources": 170
+    },
+    {
+      "field_id": "G07_007T01",
+      "ra_deg": 132.83558,
+      "dec_deg": 11.82343,
+      "radius_deg": 0.2938,
+      "n_fuv_sources": 170
+    },
+    {
+      "field_id": "G07_087T01",
+      "ra_deg": 201.36303,
+      "dec_deg": -42.99677,
+      "radius_deg": 0.2925,
+      "n_fuv_sources": 170
+    },
+    {
+      "field_id": "G06_135T03",
+      "ra_deg": 211.24652,
+      "dec_deg": 53.64967,
+      "radius_deg": 0.2789,
+      "n_fuv_sources": 169
+    },
+    {
+      "field_id": "G05_218T05",
+      "ra_deg": 253.39748,
+      "dec_deg": 39.82374,
+      "radius_deg": 0.2718,
+      "n_fuv_sources": 163
+    },
+    {
+      "field_id": "G06_087T03",
+      "ra_deg": 338.9198,
+      "dec_deg": -26.04481,
+      "radius_deg": 0.2969,
+      "n_fuv_sources": 163
+    },
+    {
+      "field_id": "G06_154T01",
+      "ra_deg": 194.71663,
+      "dec_deg": 27.73883,
+      "radius_deg": 0.2921,
+      "n_fuv_sources": 158
+    },
+    {
+      "field_id": "G07_002T01",
+      "ra_deg": 223.50217,
+      "dec_deg": 18.66024,
+      "radius_deg": 0.291,
+      "n_fuv_sources": 156
+    },
+    {
+      "field_id": "G07_003T01",
+      "ra_deg": 206.85638,
+      "dec_deg": -30.40162,
+      "radius_deg": 0.3013,
+      "n_fuv_sources": 155
+    },
+    {
+      "field_id": "G07_070T02",
+      "ra_deg": 222.83478,
+      "dec_deg": 35.58703,
+      "radius_deg": 0.2691,
+      "n_fuv_sources": 155
+    },
+    {
+      "field_id": "T01_071T01",
+      "ra_deg": 78.49343,
+      "dec_deg": -40.02806,
+      "radius_deg": 0.3019,
+      "n_fuv_sources": 155
+    },
+    {
+      "field_id": "G06_137T02",
+      "ra_deg": 195.14125,
+      "dec_deg": 27.74373,
+      "radius_deg": 0.2785,
+      "n_fuv_sources": 150
+    },
+    {
+      "field_id": "G06_086T02",
+      "ra_deg": 165.9263,
+      "dec_deg": -23.58153,
+      "radius_deg": 0.28,
+      "n_fuv_sources": 149
+    },
+    {
+      "field_id": "G08_083T04",
+      "ra_deg": 40.88171,
+      "dec_deg": 37.34968,
+      "radius_deg": 0.2734,
+      "n_fuv_sources": 149
+    },
+    {
+      "field_id": "A04_088T05",
+      "ra_deg": 30.85459,
+      "dec_deg": 30.02998,
+      "radius_deg": 0.2677,
+      "n_fuv_sources": 141
+    },
+    {
+      "field_id": "A02_046T01",
+      "ra_deg": 124.71708,
+      "dec_deg": 70.70764,
+      "radius_deg": 0.3111,
+      "n_fuv_sources": 136
+    },
+    {
+      "field_id": "A02_070T01",
+      "ra_deg": 346.13718,
+      "dec_deg": -8.66064,
+      "radius_deg": 0.2733,
+      "n_fuv_sources": 136
+    },
+    {
+      "field_id": "G06_084T01",
+      "ra_deg": 334.38924,
+      "dec_deg": -8.16441,
+      "radius_deg": 0.294,
+      "n_fuv_sources": 136
+    },
+    {
+      "field_id": "G05_248T01",
+      "ra_deg": 180.79552,
+      "dec_deg": 44.5477,
+      "radius_deg": 0.2723,
+      "n_fuv_sources": 135
+    },
+    {
+      "field_id": "G07_003T02",
+      "ra_deg": 335.15113,
+      "dec_deg": -24.65394,
+      "radius_deg": 0.2717,
+      "n_fuv_sources": 133
+    },
+    {
+      "field_id": "G06_051T01",
+      "ra_deg": 187.36462,
+      "dec_deg": 12.2925,
+      "radius_deg": 0.2744,
+      "n_fuv_sources": 132
+    },
+    {
+      "field_id": "G06_154T03",
+      "ra_deg": 176.17851,
+      "dec_deg": 19.82365,
+      "radius_deg": 0.2925,
+      "n_fuv_sources": 131
+    },
+    {
+      "field_id": "G05_083T01",
+      "ra_deg": 181.58945,
+      "dec_deg": 63.68707,
+      "radius_deg": 0.2737,
+      "n_fuv_sources": 129
+    },
+    {
+      "field_id": "G06_136T01",
+      "ra_deg": 222.36996,
+      "dec_deg": 14.91219,
+      "radius_deg": 0.2761,
+      "n_fuv_sources": 129
+    },
+    {
+      "field_id": "G05_218T01",
+      "ra_deg": 338.24972,
+      "dec_deg": 11.7319,
+      "radius_deg": 0.2672,
+      "n_fuv_sources": 128
+    },
+    {
+      "field_id": "G07_070T01",
+      "ra_deg": 148.37917,
+      "dec_deg": -19.53265,
+      "radius_deg": 0.2741,
+      "n_fuv_sources": 127
+    },
+    {
+      "field_id": "A02_075T02",
+      "ra_deg": 159.79051,
+      "dec_deg": 41.68948,
+      "radius_deg": 0.2619,
+      "n_fuv_sources": 126
+    },
+    {
+      "field_id": "G06_157T02",
+      "ra_deg": 184.73376,
+      "dec_deg": 29.78239,
+      "radius_deg": 0.2926,
+      "n_fuv_sources": 125
+    },
+    {
+      "field_id": "G05_211T01",
+      "ra_deg": 185.42905,
+      "dec_deg": 30.33533,
+      "radius_deg": 0.2655,
+      "n_fuv_sources": 123
+    },
+    {
+      "field_id": "A04_053T01",
+      "ra_deg": 344.15719,
+      "dec_deg": -36.74103,
+      "radius_deg": 0.2927,
+      "n_fuv_sources": 122
+    },
+    {
+      "field_id": "G06_138T03",
+      "ra_deg": 195.55565,
+      "dec_deg": 28.28302,
+      "radius_deg": 0.2697,
+      "n_fuv_sources": 121
+    },
+    {
+      "field_id": "A03_112T01",
+      "ra_deg": 48.065,
+      "dec_deg": -55.22672,
+      "radius_deg": 0.3045,
+      "n_fuv_sources": 118
+    },
+    {
+      "field_id": "A02_073T02",
+      "ra_deg": 175.82094,
+      "dec_deg": 19.98879,
+      "radius_deg": 0.2797,
+      "n_fuv_sources": 117
+    },
+    {
+      "field_id": "G06_154T04",
+      "ra_deg": 176.21219,
+      "dec_deg": 20.2211,
+      "radius_deg": 0.2675,
+      "n_fuv_sources": 117
+    },
+    {
+      "field_id": "G07_051T01",
+      "ra_deg": 326.66161,
+      "dec_deg": -8.56108,
+      "radius_deg": 0.2808,
+      "n_fuv_sources": 111
+    },
+    {
+      "field_id": "G05_238T01",
+      "ra_deg": 345.91831,
+      "dec_deg": 8.88782,
+      "radius_deg": 0.2759,
+      "n_fuv_sources": 107
+    },
+    {
+      "field_id": "G06_087T02",
+      "ra_deg": 208.92943,
+      "dec_deg": 40.45875,
+      "radius_deg": 0.2678,
+      "n_fuv_sources": 106
+    },
+    {
+      "field_id": "G06_136T02",
+      "ra_deg": 160.81568,
+      "dec_deg": 41.9114,
+      "radius_deg": 0.2763,
+      "n_fuv_sources": 105
+    },
+    {
+      "field_id": "G07_022T02",
+      "ra_deg": 294.48217,
+      "dec_deg": -46.21298,
+      "radius_deg": 0.2756,
+      "n_fuv_sources": 103
+    },
+    {
+      "field_id": "T01_135T01",
+      "ra_deg": 331.96964,
+      "dec_deg": 31.35396,
+      "radius_deg": 0.2836,
+      "n_fuv_sources": 103
+    },
+    {
+      "field_id": "G07_002T02",
+      "ra_deg": 354.11304,
+      "dec_deg": 21.0976,
+      "radius_deg": 0.2962,
+      "n_fuv_sources": 101
+    },
+    {
+      "field_id": "A03_008T02",
+      "ra_deg": 359.36126,
+      "dec_deg": 56.68813,
+      "radius_deg": 0.282,
+      "n_fuv_sources": 100
+    },
+    {
+      "field_id": "G05_218T04",
+      "ra_deg": 39.75293,
+      "dec_deg": 16.5795,
+      "radius_deg": 0.2764,
+      "n_fuv_sources": 99
+    },
+    {
+      "field_id": "G08_009T01",
+      "ra_deg": 329.3141,
+      "dec_deg": -7.81786,
+      "radius_deg": 0.2766,
+      "n_fuv_sources": 99
+    },
+    {
+      "field_id": "A03_135T01",
+      "ra_deg": 193.0027,
+      "dec_deg": -13.3579,
+      "radius_deg": 0.3138,
+      "n_fuv_sources": 98
+    },
+    {
+      "field_id": "A02_031T01",
+      "ra_deg": 199.11704,
+      "dec_deg": 17.69175,
+      "radius_deg": 0.2836,
+      "n_fuv_sources": 97
+    },
+    {
+      "field_id": "A02_085T02",
+      "ra_deg": 107.77197,
+      "dec_deg": 59.13244,
+      "radius_deg": 0.2717,
+      "n_fuv_sources": 94
+    },
+    {
+      "field_id": "G07_063T01",
+      "ra_deg": 311.8475,
+      "dec_deg": 30.06137,
+      "radius_deg": 0.3334,
+      "n_fuv_sources": 94
+    },
+    {
+      "field_id": "A04_227T01",
+      "ra_deg": 21.83274,
+      "dec_deg": 19.19247,
+      "radius_deg": 0.3009,
+      "n_fuv_sources": 93
+    },
+    {
+      "field_id": "G05_207T01",
+      "ra_deg": 312.08924,
+      "dec_deg": 29.89563,
+      "radius_deg": 0.329,
+      "n_fuv_sources": 93
+    },
+    {
+      "field_id": "G07_077T04",
+      "ra_deg": 221.31135,
+      "dec_deg": 38.76501,
+      "radius_deg": 0.2771,
+      "n_fuv_sources": 93
+    },
+    {
+      "field_id": "G06_077T02",
+      "ra_deg": 258.18627,
+      "dec_deg": -23.42762,
+      "radius_deg": 0.2727,
+      "n_fuv_sources": 92
+    },
+    {
+      "field_id": "A03_025T07",
+      "ra_deg": 190.4678,
+      "dec_deg": 41.27211,
+      "radius_deg": 0.2876,
+      "n_fuv_sources": 91
+    },
+    {
+      "field_id": "A03_025T08",
+      "ra_deg": 211.65396,
+      "dec_deg": 22.13728,
+      "radius_deg": 0.2686,
+      "n_fuv_sources": 91
+    },
+    {
+      "field_id": "G07_068T01",
+      "ra_deg": 60.99597,
+      "dec_deg": -43.37537,
+      "radius_deg": 0.2743,
+      "n_fuv_sources": 91
+    },
+    {
+      "field_id": "G07_077T03",
+      "ra_deg": 212.46899,
+      "dec_deg": 48.45109,
+      "radius_deg": 0.2888,
+      "n_fuv_sources": 91
+    },
+    {
+      "field_id": "A04_130T03",
+      "ra_deg": 329.58083,
+      "dec_deg": -30.21475,
+      "radius_deg": 0.2771,
+      "n_fuv_sources": 87
+    },
+    {
+      "field_id": "T01_136T01",
+      "ra_deg": 49.31592,
+      "dec_deg": -41.12602,
+      "radius_deg": 0.2856,
+      "n_fuv_sources": 84
+    },
+    {
+      "field_id": "G07_013T01",
+      "ra_deg": 304.38094,
+      "dec_deg": -70.7807,
+      "radius_deg": 0.2569,
+      "n_fuv_sources": 82
+    },
+    {
+      "field_id": "G07_076T04",
+      "ra_deg": 183.12371,
+      "dec_deg": 29.20977,
+      "radius_deg": 0.2864,
+      "n_fuv_sources": 82
+    },
+    {
+      "field_id": "A02_114T01",
+      "ra_deg": 32.6332,
+      "dec_deg": -51.03218,
+      "radius_deg": 0.2738,
+      "n_fuv_sources": 80
+    },
+    {
+      "field_id": "A03_036T01",
+      "ra_deg": 141.20175,
+      "dec_deg": 52.35869,
+      "radius_deg": 0.2637,
+      "n_fuv_sources": 80
+    },
+    {
+      "field_id": "A03_053T01",
+      "ra_deg": 270.16775,
+      "dec_deg": -25.70989,
+      "radius_deg": 0.2989,
+      "n_fuv_sources": 79
+    },
+    {
+      "field_id": "G06_132T01",
+      "ra_deg": 337.37753,
+      "dec_deg": -47.99789,
+      "radius_deg": 0.2822,
+      "n_fuv_sources": 79
+    },
+    {
+      "field_id": "A04_053T03",
+      "ra_deg": 345.54842,
+      "dec_deg": -37.06456,
+      "radius_deg": 0.2783,
+      "n_fuv_sources": 78
+    },
+    {
+      "field_id": "A04_037T03",
+      "ra_deg": 50.67706,
+      "dec_deg": -36.41357,
+      "radius_deg": 0.273,
+      "n_fuv_sources": 77
+    },
+    {
+      "field_id": "G07_024T01",
+      "ra_deg": 130.20872,
+      "dec_deg": 70.9437,
+      "radius_deg": 0.2734,
+      "n_fuv_sources": 77
+    },
+    {
+      "field_id": "G07_057T03",
+      "ra_deg": 85.61608,
+      "dec_deg": 69.37487,
+      "radius_deg": 0.2659,
+      "n_fuv_sources": 75
+    },
+    {
+      "field_id": "A04_124T01",
+      "ra_deg": 176.26611,
+      "dec_deg": 79.68548,
+      "radius_deg": 0.2812,
+      "n_fuv_sources": 74
+    },
+    {
+      "field_id": "A03_093T01",
+      "ra_deg": 169.4037,
+      "dec_deg": -19.03478,
+      "radius_deg": 0.2567,
+      "n_fuv_sources": 73
+    },
+    {
+      "field_id": "T01_163T01",
+      "ra_deg": 133.65647,
+      "dec_deg": 20.19945,
+      "radius_deg": 0.2733,
+      "n_fuv_sources": 72
+    },
+    {
+      "field_id": "A02_170T02",
+      "ra_deg": 12.71977,
+      "dec_deg": 58.19692,
+      "radius_deg": 0.2736,
+      "n_fuv_sources": 71
+    },
+    {
+      "field_id": "A03_062T01",
+      "ra_deg": 182.56401,
+      "dec_deg": 18.58004,
+      "radius_deg": 0.2663,
+      "n_fuv_sources": 71
+    },
+    {
+      "field_id": "A03_086T01",
+      "ra_deg": 83.69774,
+      "dec_deg": 21.9978,
+      "radius_deg": 0.2666,
+      "n_fuv_sources": 71
+    },
+    {
+      "field_id": "G07_057T01",
+      "ra_deg": 34.47108,
+      "dec_deg": 14.53846,
+      "radius_deg": 0.3074,
+      "n_fuv_sources": 71
+    },
+    {
+      "field_id": "G06_138T01",
+      "ra_deg": 194.29546,
+      "dec_deg": 27.37801,
+      "radius_deg": 0.273,
+      "n_fuv_sources": 70
+    },
+    {
+      "field_id": "G07_022T01",
+      "ra_deg": 223.2614,
+      "dec_deg": -55.32777,
+      "radius_deg": 0.2739,
+      "n_fuv_sources": 68
+    },
+    {
+      "field_id": "G05_246T02",
+      "ra_deg": 203.96578,
+      "dec_deg": -34.34847,
+      "radius_deg": 0.3098,
+      "n_fuv_sources": 67
+    },
+    {
+      "field_id": "G06_068T01",
+      "ra_deg": 131.71938,
+      "dec_deg": 17.88164,
+      "radius_deg": 0.2928,
+      "n_fuv_sources": 65
+    },
+    {
+      "field_id": "A03_071T01",
+      "ra_deg": 49.96079,
+      "dec_deg": 41.50465,
+      "radius_deg": 0.2686,
+      "n_fuv_sources": 64
+    },
+    {
+      "field_id": "A04_113T02",
+      "ra_deg": 345.62583,
+      "dec_deg": -40.78178,
+      "radius_deg": 0.2921,
+      "n_fuv_sources": 64
+    },
+    {
+      "field_id": "G07_035T01",
+      "ra_deg": 324.21633,
+      "dec_deg": 12.77645,
+      "radius_deg": 0.2641,
+      "n_fuv_sources": 64
+    },
+    {
+      "field_id": "A04_176T01",
+      "ra_deg": 133.88786,
+      "dec_deg": 58.69789,
+      "radius_deg": 0.2614,
+      "n_fuv_sources": 62
+    },
+    {
+      "field_id": "G05_230T05",
+      "ra_deg": 85.91591,
+      "dec_deg": -41.08516,
+      "radius_deg": 0.2815,
+      "n_fuv_sources": 62
+    },
+    {
+      "field_id": "G05_173T01",
+      "ra_deg": 135.03018,
+      "dec_deg": -45.9163,
+      "radius_deg": 0.3812,
+      "n_fuv_sources": 61
+    },
+    {
+      "field_id": "G06_139T05",
+      "ra_deg": 12.81983,
+      "dec_deg": -27.11489,
+      "radius_deg": 0.2754,
+      "n_fuv_sources": 61
+    },
+    {
+      "field_id": "A02_197T01",
+      "ra_deg": 10.09164,
+      "dec_deg": 41.0828,
+      "radius_deg": 0.3843,
+      "n_fuv_sources": 60
+    },
+    {
+      "field_id": "A03_069T02",
+      "ra_deg": 226.63442,
+      "dec_deg": 55.79156,
+      "radius_deg": 0.2714,
+      "n_fuv_sources": 58
+    },
+    {
+      "field_id": "A03_085T02",
+      "ra_deg": 51.30417,
+      "dec_deg": -8.29109,
+      "radius_deg": 0.2786,
+      "n_fuv_sources": 55
+    },
+    {
+      "field_id": "G07_086T02",
+      "ra_deg": 173.04725,
+      "dec_deg": -31.31331,
+      "radius_deg": 0.2698,
+      "n_fuv_sources": 55
+    },
+    {
+      "field_id": "A02_151T01",
+      "ra_deg": 38.44294,
+      "dec_deg": -43.82742,
+      "radius_deg": 0.2702,
+      "n_fuv_sources": 54
+    },
+    {
+      "field_id": "G07_077T01",
+      "ra_deg": 212.18522,
+      "dec_deg": 48.96712,
+      "radius_deg": 0.2877,
+      "n_fuv_sources": 54
+    },
+    {
+      "field_id": "G07_076T03",
+      "ra_deg": 278.4671,
+      "dec_deg": 22.89705,
+      "radius_deg": 0.2984,
+      "n_fuv_sources": 52
+    },
+    {
+      "field_id": "A02_150T01",
+      "ra_deg": 347.09573,
+      "dec_deg": -15.60452,
+      "radius_deg": 0.2908,
+      "n_fuv_sources": 51
+    },
+    {
+      "field_id": "A03_033T01",
+      "ra_deg": 356.77118,
+      "dec_deg": 51.68793,
+      "radius_deg": 0.2898,
+      "n_fuv_sources": 51
+    },
+    {
+      "field_id": "G07_011T04",
+      "ra_deg": 346.22875,
+      "dec_deg": 12.31997,
+      "radius_deg": 0.2536,
+      "n_fuv_sources": 51
+    },
+    {
+      "field_id": "G08_048T01",
+      "ra_deg": 49.25017,
+      "dec_deg": -41.07964,
+      "radius_deg": 0.2576,
+      "n_fuv_sources": 50
+    },
+    {
+      "field_id": "A04_053T04",
+      "ra_deg": 349.36882,
+      "dec_deg": -34.7881,
+      "radius_deg": 0.2622,
+      "n_fuv_sources": 49
+    },
+    {
+      "field_id": "A04_113T01",
+      "ra_deg": 338.4773,
+      "dec_deg": -40.92469,
+      "radius_deg": 0.2829,
+      "n_fuv_sources": 49
+    },
+    {
+      "field_id": "A04_164T01",
+      "ra_deg": 50.64009,
+      "dec_deg": -37.19185,
+      "radius_deg": 0.2774,
+      "n_fuv_sources": 49
+    },
+    {
+      "field_id": "G06_086T01",
+      "ra_deg": 299.75505,
+      "dec_deg": 65.13325,
+      "radius_deg": 0.2832,
+      "n_fuv_sources": 49
+    },
+    {
+      "field_id": "G08_024T01",
+      "ra_deg": 137.79374,
+      "dec_deg": 58.06286,
+      "radius_deg": 0.2741,
+      "n_fuv_sources": 49
+    },
+    {
+      "field_id": "G07_084T03",
+      "ra_deg": 202.98674,
+      "dec_deg": 66.54056,
+      "radius_deg": 0.2786,
+      "n_fuv_sources": 48
+    },
+    {
+      "field_id": "G06_124T01",
+      "ra_deg": 198.39615,
+      "dec_deg": -19.55851,
+      "radius_deg": 0.2543,
+      "n_fuv_sources": 47
+    },
+    {
+      "field_id": "G07_051T02",
+      "ra_deg": 17.83434,
+      "dec_deg": 19.4679,
+      "radius_deg": 0.255,
+      "n_fuv_sources": 47
+    },
+    {
+      "field_id": "A02_075T01",
+      "ra_deg": 123.678,
+      "dec_deg": 49.05086,
+      "radius_deg": 0.2708,
+      "n_fuv_sources": 46
+    },
+    {
+      "field_id": "A03_008T01",
+      "ra_deg": 290.25374,
+      "dec_deg": 37.80386,
+      "radius_deg": 0.2757,
+      "n_fuv_sources": 46
+    },
+    {
+      "field_id": "G05_083T02",
+      "ra_deg": 218.08771,
+      "dec_deg": 56.83295,
+      "radius_deg": 0.2954,
+      "n_fuv_sources": 45
+    },
+    {
+      "field_id": "A04_167T04",
+      "ra_deg": 12.44939,
+      "dec_deg": 32.29887,
+      "radius_deg": 0.2789,
+      "n_fuv_sources": 44
+    },
+    {
+      "field_id": "G05_083T03",
+      "ra_deg": 223.36268,
+      "dec_deg": 39.04619,
+      "radius_deg": 0.2804,
+      "n_fuv_sources": 43
+    },
+    {
+      "field_id": "G06_071T01",
+      "ra_deg": 258.42254,
+      "dec_deg": -37.02044,
+      "radius_deg": 0.2811,
+      "n_fuv_sources": 43
+    },
+    {
+      "field_id": "G06_137T01",
+      "ra_deg": 194.29793,
+      "dec_deg": 27.31499,
+      "radius_deg": 0.2773,
+      "n_fuv_sources": 42
+    },
+    {
+      "field_id": "G06_139T01",
+      "ra_deg": 327.77018,
+      "dec_deg": -8.49657,
+      "radius_deg": 0.2937,
+      "n_fuv_sources": 41
+    },
+    {
+      "field_id": "G06_134T03",
+      "ra_deg": 14.88318,
+      "dec_deg": -59.66217,
+      "radius_deg": 0.2913,
+      "n_fuv_sources": 40
+    },
+    {
+      "field_id": "G06_139T02",
+      "ra_deg": 29.36385,
+      "dec_deg": 13.07298,
+      "radius_deg": 0.3458,
+      "n_fuv_sources": 40
+    },
+    {
+      "field_id": "G08_076T03",
+      "ra_deg": 38.72837,
+      "dec_deg": 32.88699,
+      "radius_deg": 0.302,
+      "n_fuv_sources": 40
+    },
+    {
+      "field_id": "T01_106T01",
+      "ra_deg": 228.27737,
+      "dec_deg": -9.13301,
+      "radius_deg": 0.2838,
+      "n_fuv_sources": 40
+    },
+    {
+      "field_id": "G07_077T02",
+      "ra_deg": 212.73678,
+      "dec_deg": 48.76227,
+      "radius_deg": 0.2981,
+      "n_fuv_sources": 39
+    },
+    {
+      "field_id": "A04_054T02",
+      "ra_deg": 31.12172,
+      "dec_deg": -18.01321,
+      "radius_deg": 0.2845,
+      "n_fuv_sources": 38
+    },
+    {
+      "field_id": "G05_239T02",
+      "ra_deg": 165.18116,
+      "dec_deg": 10.09392,
+      "radius_deg": 0.2909,
+      "n_fuv_sources": 37
+    },
+    {
+      "field_id": "G05_172T01",
+      "ra_deg": 135.07702,
+      "dec_deg": -45.46473,
+      "radius_deg": 0.2688,
+      "n_fuv_sources": 36
+    },
+    {
+      "field_id": "G05_182T01",
+      "ra_deg": 193.90203,
+      "dec_deg": 25.94111,
+      "radius_deg": 0.2733,
+      "n_fuv_sources": 36
+    },
+    {
+      "field_id": "G05_258T01",
+      "ra_deg": 12.22164,
+      "dec_deg": 85.26432,
+      "radius_deg": 0.2891,
+      "n_fuv_sources": 36
+    },
+    {
+      "field_id": "A02_165T03",
+      "ra_deg": 187.09716,
+      "dec_deg": 44.54767,
+      "radius_deg": 0.3138,
+      "n_fuv_sources": 35
+    },
+    {
+      "field_id": "A04_137T01",
+      "ra_deg": 1.5563,
+      "dec_deg": 20.20982,
+      "radius_deg": 0.2925,
+      "n_fuv_sources": 35
+    },
+    {
+      "field_id": "G05_178T01",
+      "ra_deg": 112.2806,
+      "dec_deg": 13.22834,
+      "radius_deg": 0.2694,
+      "n_fuv_sources": 35
+    },
+    {
+      "field_id": "A03_091T01",
+      "ra_deg": 219.22712,
+      "dec_deg": 18.32588,
+      "radius_deg": 0.2968,
+      "n_fuv_sources": 34
+    },
+    {
+      "field_id": "A02_191T02",
+      "ra_deg": 214.14211,
+      "dec_deg": 53.59372,
+      "radius_deg": 0.2731,
+      "n_fuv_sources": 32
+    },
+    {
+      "field_id": "G06_157T01",
+      "ra_deg": 20.75364,
+      "dec_deg": -58.87121,
+      "radius_deg": 0.2609,
+      "n_fuv_sources": 31
+    },
+    {
+      "field_id": "A02_173T01",
+      "ra_deg": 20.87811,
+      "dec_deg": 57.65375,
+      "radius_deg": 0.2994,
+      "n_fuv_sources": 30
+    },
+    {
+      "field_id": "A02_075T05",
+      "ra_deg": 126.56161,
+      "dec_deg": 45.96147,
+      "radius_deg": 0.2716,
+      "n_fuv_sources": 29
+    },
+    {
+      "field_id": "A03_069T03",
+      "ra_deg": 54.1973,
+      "dec_deg": -36.03014,
+      "radius_deg": 0.2724,
+      "n_fuv_sources": 29
+    },
+    {
+      "field_id": "G07_080T03",
+      "ra_deg": 129.65235,
+      "dec_deg": 53.92665,
+      "radius_deg": 0.2933,
+      "n_fuv_sources": 29
+    },
+    {
+      "field_id": "G06_168T10",
+      "ra_deg": 157.32068,
+      "dec_deg": 17.47221,
+      "radius_deg": 0.2603,
+      "n_fuv_sources": 28
+    },
+    {
+      "field_id": "A02_165T06",
+      "ra_deg": 155.89048,
+      "dec_deg": 10.92122,
+      "radius_deg": 0.2628,
+      "n_fuv_sources": 26
+    },
+    {
+      "field_id": "A03_091T04",
+      "ra_deg": 203.0958,
+      "dec_deg": 11.16814,
+      "radius_deg": 0.2766,
+      "n_fuv_sources": 26
+    },
+    {
+      "field_id": "G06_168T02",
+      "ra_deg": 8.23999,
+      "dec_deg": -10.745,
+      "radius_deg": 0.2567,
+      "n_fuv_sources": 25
+    },
+    {
+      "field_id": "G08_024T03",
+      "ra_deg": 131.94758,
+      "dec_deg": 57.94954,
+      "radius_deg": 0.2805,
+      "n_fuv_sources": 25
+    },
+    {
+      "field_id": "G08_046T09",
+      "ra_deg": 237.33153,
+      "dec_deg": 47.11446,
+      "radius_deg": 0.2629,
+      "n_fuv_sources": 25
+    },
+    {
+      "field_id": "A02_165T04",
+      "ra_deg": 337.97281,
+      "dec_deg": 19.74633,
+      "radius_deg": 0.2702,
+      "n_fuv_sources": 24
+    },
+    {
+      "field_id": "A04_130T01",
+      "ra_deg": 38.07692,
+      "dec_deg": 20.29811,
+      "radius_deg": 0.2774,
+      "n_fuv_sources": 24
+    },
+    {
+      "field_id": "G06_168T15",
+      "ra_deg": 189.81448,
+      "dec_deg": 47.62735,
+      "radius_deg": 0.2664,
+      "n_fuv_sources": 24
+    },
+    {
+      "field_id": "A02_150T04",
+      "ra_deg": 211.33541,
+      "dec_deg": 28.47341,
+      "radius_deg": 0.2989,
+      "n_fuv_sources": 23
+    },
+    {
+      "field_id": "A04_080T03",
+      "ra_deg": 7.71153,
+      "dec_deg": -46.34795,
+      "radius_deg": 0.2889,
+      "n_fuv_sources": 23
+    },
+    {
+      "field_id": "A02_082T01",
+      "ra_deg": 76.60847,
+      "dec_deg": -21.63189,
+      "radius_deg": 0.2753,
+      "n_fuv_sources": 22
+    },
+    {
+      "field_id": "A02_178T01",
+      "ra_deg": 207.24947,
+      "dec_deg": -30.29018,
+      "radius_deg": 0.264,
+      "n_fuv_sources": 22
+    },
+    {
+      "field_id": "T01_200T01",
+      "ra_deg": 299.79899,
+      "dec_deg": 65.15428,
+      "radius_deg": 0.2805,
+      "n_fuv_sources": 22
+    },
+    {
+      "field_id": "A02_058T02",
+      "ra_deg": 184.86305,
+      "dec_deg": 14.89656,
+      "radius_deg": 0.3099,
+      "n_fuv_sources": 21
+    },
+    {
+      "field_id": "A03_091T06",
+      "ra_deg": 174.6126,
+      "dec_deg": 12.12878,
+      "radius_deg": 0.2671,
+      "n_fuv_sources": 21
+    },
+    {
+      "field_id": "G08_071T02",
+      "ra_deg": 345.70792,
+      "dec_deg": 8.96027,
+      "radius_deg": 0.24,
+      "n_fuv_sources": 21
+    },
+    {
+      "field_id": "A03_062T04",
+      "ra_deg": 199.12447,
+      "dec_deg": 17.76695,
+      "radius_deg": 0.2708,
+      "n_fuv_sources": 20
+    },
+    {
+      "field_id": "T01_112T01",
+      "ra_deg": 83.48705,
+      "dec_deg": 22.06024,
+      "radius_deg": 0.2835,
+      "n_fuv_sources": 20
+    },
+    {
+      "field_id": "G06_168T23",
+      "ra_deg": 255.31914,
+      "dec_deg": 16.17358,
+      "radius_deg": 0.3418,
+      "n_fuv_sources": 19
+    },
+    {
+      "field_id": "A04_145T01",
+      "ra_deg": 20.92985,
+      "dec_deg": 57.62723,
+      "radius_deg": 0.2689,
+      "n_fuv_sources": 17
+    },
+    {
+      "field_id": "A04_049T01",
+      "ra_deg": 356.67005,
+      "dec_deg": 51.7858,
+      "radius_deg": 0.2783,
+      "n_fuv_sources": 16
+    },
+    {
+      "field_id": "G06_168T07",
+      "ra_deg": 48.00035,
+      "dec_deg": -67.14517,
+      "radius_deg": 0.2608,
+      "n_fuv_sources": 16
+    },
+    {
+      "field_id": "A03_078T01",
+      "ra_deg": 38.28103,
+      "dec_deg": 20.2656,
+      "radius_deg": 0.2688,
+      "n_fuv_sources": 15
+    },
+    {
+      "field_id": "T01_051T01",
+      "ra_deg": 25.3643,
+      "dec_deg": 83.50321,
+      "radius_deg": 0.2811,
+      "n_fuv_sources": 13
+    },
+    {
+      "field_id": "A02_170T03",
+      "ra_deg": 69.71285,
+      "dec_deg": 50.7638,
+      "radius_deg": 0.2656,
+      "n_fuv_sources": 12
+    },
+    {
+      "field_id": "C03_015T01",
+      "ra_deg": 11.26822,
+      "dec_deg": 85.14484,
+      "radius_deg": 0.24,
+      "n_fuv_sources": 12
+    },
+    {
+      "field_id": "G05_209T01",
+      "ra_deg": 11.90291,
+      "dec_deg": 85.18879,
+      "radius_deg": 0.2497,
+      "n_fuv_sources": 12
+    },
+    {
+      "field_id": "C02_016T01",
+      "ra_deg": 10.99493,
+      "dec_deg": 85.28653,
+      "radius_deg": 0.2741,
+      "n_fuv_sources": 10
+    },
+    {
+      "field_id": "G06_168T16",
+      "ra_deg": 192.02909,
+      "dec_deg": 61.73416,
+      "radius_deg": 0.2513,
+      "n_fuv_sources": 10
+    },
+    {
+      "field_id": "T01_034T01",
+      "ra_deg": 11.46821,
+      "dec_deg": 85.06404,
+      "radius_deg": 0.2556,
+      "n_fuv_sources": 10
+    },
+    {
+      "field_id": "A03_091T02",
+      "ra_deg": 203.69159,
+      "dec_deg": -23.38669,
+      "radius_deg": 0.2491,
+      "n_fuv_sources": 9
+    },
+    {
+      "field_id": "A04_080T02",
+      "ra_deg": 4.28218,
+      "dec_deg": -17.77739,
+      "radius_deg": 0.2592,
+      "n_fuv_sources": 9
+    },
+    {
+      "field_id": "A04_145T02",
+      "ra_deg": 35.71901,
+      "dec_deg": 70.98356,
+      "radius_deg": 0.24,
+      "n_fuv_sources": 8
+    },
+    {
+      "field_id": "G07_076T02",
+      "ra_deg": 229.58002,
+      "dec_deg": -24.0164,
+      "radius_deg": 0.24,
+      "n_fuv_sources": 8
+    },
+    {
+      "field_id": "A04_080T01",
+      "ra_deg": 4.80677,
+      "dec_deg": -18.71885,
+      "radius_deg": 0.24,
+      "n_fuv_sources": 7
+    },
+    {
+      "field_id": "A04_145T03",
+      "ra_deg": 78.27015,
+      "dec_deg": 21.86552,
+      "radius_deg": 0.24,
+      "n_fuv_sources": 7
+    },
+    {
+      "field_id": "T01_055T01",
+      "ra_deg": 58.76921,
+      "dec_deg": 9.8071,
+      "radius_deg": 0.241,
+      "n_fuv_sources": 7
+    },
+    {
+      "field_id": "T01_105T01",
+      "ra_deg": 233.13772,
+      "dec_deg": -8.55919,
+      "radius_deg": 0.2462,
+      "n_fuv_sources": 7
+    },
+    {
+      "field_id": "A03_064T01",
+      "ra_deg": 44.0098,
+      "dec_deg": 20.04507,
+      "radius_deg": 0.24,
+      "n_fuv_sources": 6
+    },
+    {
+      "field_id": "A04_144T01",
+      "ra_deg": 64.82369,
+      "dec_deg": 38.13603,
+      "radius_deg": 0.24,
+      "n_fuv_sources": 5
+    },
+    {
+      "field_id": "T01_057T01",
+      "ra_deg": 62.32644,
+      "dec_deg": 17.07798,
+      "radius_deg": 0.24,
+      "n_fuv_sources": 5
+    },
+    {
+      "field_id": "A02_199T01",
+      "ra_deg": 299.96761,
+      "dec_deg": 64.97678,
+      "radius_deg": 0.24,
+      "n_fuv_sources": 2
+    }
+  ]
+}

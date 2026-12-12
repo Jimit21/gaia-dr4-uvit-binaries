@@ -1,0 +1,15 @@
+{
+  "timestamp_utc": "2026-12-12T11:27:55.051651+00:00",
+  "priority_systems_audited": 11,
+  "brand_new_dr4_orbits_total": 8,
+  "gold_total": 5,
+  "gold_brand_new_dr4_orbits": 4,
+  "reclassified_benchmarks": {
+    "604917728138508160": "KNOWN_BENCHMARK_RECOVERY"
+  },
+  "tier_counts_post_novelty": {
+    "TIER_1_GOLD_CANDIDATE": 5,
+    "TIER_2_SILVER_CANDIDATE": 4,
+    "KNOWN_BENCHMARK_RECOVERY": 2
+  }
+}
